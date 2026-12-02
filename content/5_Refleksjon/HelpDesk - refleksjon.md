@@ -1,0 +1,2 @@
+#### Hvorfor ikke login til helpdesk? 
+Jeg har valgt å ikke ha noen innloggingsfunksjon for værken utviklere eller brukere for å komme inn i applikasjonen fordi jeg ikke tenkte at det var nødvendig fordi de allerede var på sine egne subnett/LAN. 

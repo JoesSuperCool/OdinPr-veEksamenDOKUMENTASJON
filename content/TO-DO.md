@@ -1,0 +1,3 @@
+- ~~Fikse dokumentasjon for brannmur regler: tabeller ikke skjermbilder.~~ 
+- DEL 4: skisse over hvordan ting funger. 
+- Fullført nettverksskisse med brannmurregler. 

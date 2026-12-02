@@ -1,0 +1,9 @@
+#### gb-admin01 
+**Brukernavn:** lokaladmin 
+**Passord:** eQGsrvIh2D
+#### gb-bruker01
+**Brukernavn:** lokalbruker
+**Passord:** 8KAG6ag1D1
+#### gb-web01 
+**Brukernavn:** lokaladmin 
+**Passord:** 0PfSi8cj1v

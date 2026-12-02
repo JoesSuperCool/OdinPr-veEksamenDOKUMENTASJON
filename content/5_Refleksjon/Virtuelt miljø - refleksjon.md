@@ -1,0 +1,6 @@
+#### Hvorfor Windows 10 for bruker- og utvikler-VM'er? 
+Jeg valgte å bruke Windows 10 for bruker- og utvikler-VM'ene fordi det er det enkleste visuelt. Siden disse VM'ene skal ha tilgang til HelpDesk-applikasjonen hjelper det også at WIN10 VM'er har Microsoft Edge. 
+#### Hvorfor Ubuntu med Nginx for Webserver? 
+Jeg valgte å bruke Ubuntu som operativsystem og Nginx som tjeneste for Webserveren (gb-web01) fordi det var en løsning jeg hadde implementert før, på Orange Business, og dermed var litt kjent med. Nginx er en vanlig brukt tjeneste for Webserver, det betyr også at det finnes mye kilder til informasjon angående setup, konfigurasjon og vedlikehold. Ubuntu og Nginx var også det de fleste i klassen brukte, som betydde at jeg ville kunne få hjelp av de rundt meg. 
+#### Hvorfor pfSense for ruter / brannmur? 
+Jeg valgte å bruke pfSense for ruteren fordi den kombinerer ruting, DNS, DHCP, NAT og brannmur i en singulær VM. pfSense gjør nettverkssegmentering og kontrollert kommunikasjon mellom klient- og servernettet. pfSense er også gratis og open source. pfSense WebGUI forenkler konfigurasjon, av blant annet brannmur regler, administrasjon og feilsøking av nettverket. 
